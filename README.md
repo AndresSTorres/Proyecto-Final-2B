@@ -3,9 +3,6 @@
 **Materia:** Lenguajes de Interfaz  
 **Ruta 2:** Sistemas Embebidos y Automatización
 
-**Video de Presentacion**
-https://drive.google.com/file/d/15hb8ClQLs_LhjrmMR2omzBCovXu-C3_7/view?usp=sharing
-
 
 ## Integrantes y contribuciones
 
@@ -83,6 +80,9 @@ Se utilizó ChatGPT para organizar la información del documento y diseñar un c
 **Prompt principal:**
 
 > utilizando los requerimientos del proyecto dame un código en ensamblador, toma en cuenta que usaremos leds para la demostración de las señales en vez de un osciloscopio
+
+**Video de Demostracion**
+https://drive.google.com/file/d/15hb8ClQLs_LhjrmMR2omzBCovXu-C3_7/view?usp=sharing
 
 ## Conclusión
 
