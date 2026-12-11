@@ -9,7 +9,7 @@
 | Integrante | Contribución |
 | --- | --- |
 | Andrés Gustavo Soto Torres | Desarrollo del documento y documentación del proyecto. |
-| Aram Gutiérrez | Desarrollo de Arduino y montaje del circuito. |
+| Aram Gutiérrez Alcantar | Desarrollo de Arduino y montaje del circuito. |
 
 ## Descripción y estructura
 
@@ -417,8 +417,8 @@ void loop() {
   }
 }
 ├── docs/
-│   └── diagramas/        # Documentación y evidencias
-└── README.md             # Instrucciones y declaración de IA
+│   └── diagramas/        (https://github.com/AndresSTorres/Proyecto-Final-2B.git)
+└── README.md             
 ```
 
 ## Materiales y conexiones
