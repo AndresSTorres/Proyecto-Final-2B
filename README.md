@@ -417,7 +417,23 @@ void loop() {
   }
 }
 ├── docs/
-│   └── diagramas/        (https://github.com/AndresSTorres/Proyecto-Final-2B.git)
+│   └── diagramas/        Cómo compilar y ejecutar
+
+PC (Windows)
+
+Opción A: Desde Visual Studio (MASM x64)
+
+Abrir el proyecto vacío de C++ configurado en plataforma x64 con dependencias de compilación MASM activadas.
+
+En Propiedades del proyecto -> Vinculador, verificar: Subsistema Consola, Punto de entrada main y dependencia kernel32.lib.
+
+Compilar (Ctrl + Shift + B) y ejecutar (F5), cerrando previamente el Monitor Serie de Arduino IDE.
+
+Opción B: Desde consola (UASM64 + GoLink)
+
+uasm64 -win64 pc/main.asm
+GoLink.exe main.obj kernel32.dll /fo main.exe /console /entry main
+main.exe
 └── README.md             
 ```
 
